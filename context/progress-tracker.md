@@ -17,9 +17,16 @@ Update this file whenever the current phase, active feature, or implementation s
 - lucide-react is installed and available.
 - A reusable cn() helper exists in lib/utils.ts.
 
-## In Progress
+- Implemented `Editor Navbar` component (components/editor-navbar.tsx).
+- Implemented `Project Sidebar` component (components/editor/project-sidebar.tsx).
+- Implemented `Dialog Pattern` skeleton (components/editor/dialog-pattern.tsx).
 
+## In Progress
 - Integrating the new primitives into the app shell and validating imports and theme behavior.
+
+- Implement `Editor Navbar` component (components/editor-navbar.tsx).
+- Implement `Project Sidebar` component (components/editor/project-sidebar.tsx).
+- Implement `Dialog Pattern` skeleton for future dialogs (components/editor/dialog-pattern.tsx).
 
 ## Next Up
 
